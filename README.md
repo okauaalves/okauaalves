@@ -28,6 +28,10 @@ Feito com Next.js, TypeScript, Supabase e Vercel.
 
 Também sou sócio da Tréville, onde cuido da tecnologia dos produtos. Fiquei duas vezes em 1º lugar como desenvolvedor no Destaque Empresarial e Profissional de Lago da Pedra.
 
+Tenho a credencial AWS Developer e fui aprovado em 7 faculdades aos 15 anos.
+
+Também trabalhei com design gráfico. Na Mega Criativa, fiz projetos de adesivação para fachadas e peças em acrílico, marcas e flyers. Na Portinos, fui designer freelancer.
+
 ## Onde me encontrar
 
 - Instagram de desenvolvedor: [@o_kaua_dev](https://www.instagram.com/o_kaua_dev/)
